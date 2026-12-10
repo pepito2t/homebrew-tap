@@ -1,10 +1,10 @@
 cask "orbit" do
-  version "0.5.0"
-  sha256 "a1145cd10b8f458ecab40e03d2b1944af12b6992d8520ca488bd199525c50be1"
+  version "0.6.0"
+  sha256 "8f9327e498a66fcbbb9739d2b23ce6718229257cb419ecc8558f2d30a4b90eb8"
 
   url "https://github.com/pepito2t/orbit/releases/download/v#{version}/Orbit_#{version}_universal.dmg"
   name "Orbit"
-  desc "Keyboard-first workspace for mail, docs, tasks and calendar"
+  desc "Workspace for mail, docs, tasks and calendar"
   homepage "https://github.com/pepito2t/orbit"
 
   livecheck do
@@ -17,9 +17,11 @@ cask "orbit" do
   app "Orbit.app"
 
   # Not notarized (no Apple Developer account): without this, Gatekeeper refuses to open it.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Orbit.app"]
+  postflight_steps do
+    on_macos do
+      run "/usr/bin/xattr",
+          args: ["-dr", "com.apple.quarantine", "{{appdir}}/Orbit.app"]
+    end
   end
 
   zap trash: [
