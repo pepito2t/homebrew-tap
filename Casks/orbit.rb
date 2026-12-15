@@ -1,6 +1,6 @@
 cask "orbit" do
-  version "0.9.7"
-  sha256 "73036ce4ae467db91b00218d49a92436af310369fda1e5881da6577dfeeb8e21"
+  version "0.9.8"
+  sha256 "8a398fee0f6b264489f0719b20169b6557a3bacc2bfad36a77d9a4ebb00c76c0"
 
   url "https://github.com/pepito2t/orbit/releases/download/v#{version}/Orbit_#{version}_universal.dmg"
   name "Orbit"
