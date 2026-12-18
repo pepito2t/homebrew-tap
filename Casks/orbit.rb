@@ -1,8 +1,11 @@
 cask "orbit" do
-  version "0.9.15"
-  sha256 "1756006569f5c78a57b8e5fc47a16c8c1dd947b6c5e8d962fb346fae2bbb3f28"
+  arch arm: "aarch64", intel: "x64"
 
-  url "https://github.com/pepito2t/orbit/releases/download/v#{version}/Orbit_#{version}_universal.dmg"
+  version "0.9.16"
+  sha256 arm:   "4e643ac23a63a07e57b906d1bb656e55fd26866840ba3eba4ad12f6c248638c4",
+         intel: "1ed9f92aa95b64d67b4a7c5ec2e31d39bb12ff6c0162c8fdfa4d9ada8dc48c1a"
+
+  url "https://github.com/pepito2t/orbit/releases/download/v#{version}/Orbit_#{version}_#{arch}.dmg"
   name "Orbit"
   desc "Workspace for mail, docs, tasks and calendar"
   homepage "https://github.com/pepito2t/orbit"
