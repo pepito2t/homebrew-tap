@@ -1,9 +1,9 @@
 cask "orbit" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.9.19"
-  sha256 arm:   "1eb56f2aeadc1d6c2fd625adef3d291394d7cedcba4e70aa1468447af740d078",
-         intel: "e09ffd096db155feb095cd2a72e67bb445e8d476ab1edba82fb180295b428888"
+  version "0.9.20"
+  sha256 arm:   "07657f605665d5be14dc8e9803985316dcc698a2dde40e1ba587005cda1850d6",
+         intel: "b5ca9107b2d3c9bec3e6cdf6a36ecbe6403bbe64c80a84afcb511b9c1fe52ab3"
 
   url "https://github.com/pepito2t/orbit/releases/download/v#{version}/Orbit_#{version}_#{arch}.dmg"
   name "Orbit"
